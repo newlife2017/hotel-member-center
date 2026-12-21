@@ -1,0 +1,10 @@
+{
+  "name": "多店会员中心",
+  "description": "会员中心双样式与多店入口切换",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "vueVersion": "3",
+  "uniStatistics": { "enable": false },
+  "mp-weixin": { "usingComponents": true },
+  "h5": { "router": { "mode": "hash" } }
+}

@@ -1,0 +1,12 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "多店会员中心",
+        "navigationBarBackgroundColor": "#176757",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ]
+}
