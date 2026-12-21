@@ -4,6 +4,8 @@
 
 <img src="preview.png" width="440" alt="多店会员中心布局预览">
 
+[在线切换两套会员中心](https://www.shoubianjiudian.com/tool/hotel-member-center/)
+
 ## 先试两套布局
 
 用 HBuilderX 打开含 `pages.json` 的目录，选择「运行到浏览器」。无需配置接口。初始页面选中「轻奢经典」「多商户平台」「会员」。
